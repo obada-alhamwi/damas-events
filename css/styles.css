@@ -1,0 +1,204 @@
+/* set Variables */
+:root {
+    --MainColor: #1A2D42;
+    --SecondaryColor: #2E4156;
+    --thirdColor: #AAB7B7;
+    --FourthColor: #c0c8ca;
+    --FifthColor: #D4D8DD;
+    --whiteColor: #fcfbfa;
+    --bs-primary-rgb:26, 45, 66;
+    --bs-dark-rgb:26, 45, 66;
+}
+
+body {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    background-color: var(--FifthColor);
+    color: #333;
+}
+
+/* تخصيص Navbar */
+
+
+header li a {
+    font-size: 23px !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.8rem;
+    background-color: var(--MainColor) !important; 
+}
+
+.navbar-brand img {
+    height: 80px;
+}
+
+.navbar {
+    background-color: var(--MainColor) !important;
+}
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--whiteColor) !important;
+
+    transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+
+
+/* تخصيص البطاقات */
+
+.event-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    background-color: var(--thirdColor) !important;
+}
+
+.event-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.event-card img {
+    transition: transform 0.5s ease;
+}
+
+.event-card:hover img {
+    transform: scale(1.1);
+}
+
+
+/* تخصيص الأزرار */
+
+.btn {
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--whiteColor) !important ;
+    border-color: var(--MainColor) !important;
+    color: var(--MainColor) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--SecondaryColor) !important;
+    border-color: var(--FifthColor) !important;
+    color: var(--whiteColor) !important;
+    transform: translateY(-2px);
+}
+
+
+/* تخصيص العناوين */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    color: var(--MainColor) !important;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    color: var(--MainColor);
+}
+
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+        color: var(--MainColor) !important;
+    }
+}
+
+
+/* تخصيص الفوتر */
+
+footer {
+    color: white;
+    padding: 60px 0 30px;
+    background-color: var(--SecondaryColor) !important;
+}
+
+footer h5 {
+    font-weight: 600;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+footer h5::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background-color: var(--FourthColor);
+}
+
+
+/* تأثيرات الظهور عند التمرير */
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.navbar-scrolled {
+    padding: 10px 0 !important;
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-scrolled .navbar-brand {
+    color: var(--MainColor) !important;
+}
+
+.navbar-scrolled .nav-link {
+    color: var(--MainColor) !important;
+}
+
+footer h5 {
+    color: var(--FifthColor) !important;
+}
+
+.text-primary {
+    color: var(--MainColor) !important;
+}
+
+.card-header{
+    background-color: var(--FourthColor) !important;
+}
+
+.card {
+    background-color: var(--thirdColor);
+}
+
+.row {
+    justify-content: center;
+}
